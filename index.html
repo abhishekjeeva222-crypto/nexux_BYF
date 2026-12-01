@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROJECT NEXUS | Humans and AI, Growing Together</title>
+<style>
+:root{--bg:#07111f;--panel:#101f33;--panel2:#142943;--text:#eef6ff;--muted:#a9bdd3;--cyan:#55e6e0;--blue:#78a9ff;--purple:#b99cff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:radial-gradient(circle at 15% 0%,#17385a 0,transparent 32%),radial-gradient(circle at 90% 20%,#2a1d54 0,transparent 30%),var(--bg);min-height:100vh}
+header{padding:28px 7vw 18px;display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:2px;font-size:1.1rem}.brand span{color:var(--cyan)}.tag{color:var(--muted);font-size:.85rem}
+main{width:min(1120px,90%);margin:0 auto;padding:54px 0 70px}
+.hero{text-align:center;margin-bottom:38px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:3px;font-size:.76rem}
+h1{font-size:clamp(2.5rem,7vw,5.3rem);line-height:1;margin:15px 0;background:linear-gradient(90deg,#fff,var(--cyan),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(1rem,2vw,1.3rem);color:#c4d5e8;margin:0 0 24px}.hero p{color:var(--muted);max-width:650px;margin:0 auto 25px;line-height:1.7}
+.namebar{display:flex;max-width:470px;margin:auto;gap:10px}.namebar input{flex:1}
+input,select{width:100%;background:#091728;border:1px solid #2c4865;color:var(--text);padding:13px 14px;border-radius:11px;font:inherit;outline:none}
+input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #55e6e022}
+button{border:0;border-radius:11px;padding:12px 18px;background:linear-gradient(120deg,#35cfc9,#6e9cff);color:#06121e;font-weight:800;font-size:.95rem;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}button.secondary{background:#213a56;color:var(--text);border:1px solid #3a5877}
+.welcome{color:var(--cyan);font-weight:700;text-align:center;min-height:25px;margin:14px 0 26px}
+.grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(230px,1fr));gap:16px}
+.module{background:linear-gradient(145deg,rgba(20,41,67,.95),rgba(11,25,43,.95));border:1px solid var(--line);border-radius:18px;padding:22px;text-align:left;min-height:190px;cursor:pointer;transition:.22s;position:relative;overflow:hidden}
+.module:hover{transform:translateY(-5px);border-color:#55e6e077;box-shadow:0 15px 40px #0005}.module .num{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:2px}.module .emoji{font-size:1.8rem;margin:12px 0}.module h2{font-size:1.13rem;margin:0 0 9px}.module p{color:var(--muted);line-height:1.5;font-size:.9rem;margin:0}.module:after{content:"↗";position:absolute;right:20px;top:20px;color:#6f8eae}
+.workspace{display:none;margin-top:25px;background:rgba(12,29,49,.96);border:1px solid #34516d;border-radius:20px;padding:clamp(20px,4vw,34px);box-shadow:0 20px 60px #0005}
+.workspace.active{display:block;animation:appear .25s ease}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.workspace h2{margin:0 0 8px;font-size:1.65rem}.intro{color:var(--muted);line-height:1.6;margin-top:0}
+.tips{display:grid;gap:12px;margin:22px 0}.tip{background:#142a43;padding:14px 16px;border-radius:12px;border-left:3px solid var(--cyan);line-height:1.5}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px;margin:20px 0}.field label{display:block;color:#c8d8e8;font-size:.9rem;margin-bottom:8px}
+.result{margin-top:18px;padding:18px;border-radius:13px;background:#0b1b2d;border:1px solid #31506e;line-height:1.65;display:none}.result.show{display:block}.score{font-size:2.3rem;font-weight:900;color:var(--cyan)}
+.links{display:grid;gap:12px;margin:20px 0}.resource{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px;background:#142a43;border-radius:12px;color:var(--text);text-decoration:none;border:1px solid var(--line)}.resource:hover{border-color:var(--cyan)}.resource small{display:block;color:var(--muted);margin-top:4px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.foot{text-align:center;color:#8199b4;font-size:.85rem;margin-top:38px}
+@media(max-width:560px){header{padding:20px 5%;align-items:flex-start;flex-direction:column}.namebar{flex-direction:column}main{padding-top:38px}.resource{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="brand">NEXUS<span>.</span></div><div class="tag">NYPO JUNIOR · ROUND 2</div></header>
+<main>
+<section class="hero">
+  <div class="eyebrow">THE FUTURE IS A TEAM EFFORT</div>
+  <h1>PROJECT NEXUS</h1>
+  <div class="subtitle">Humans and AI, Growing Together</div>
+  <p>A space to build human skills, use artificial intelligence responsibly and prepare for a future where people and technology work side by side.</p>
+  <div class="namebar"><input id="visitorName" type="text" placeholder="Enter your name" maxlength="40" aria-label="Your name"><button onclick="welcomeUser()">Get Started</button></div>
+</section>
+<div class="welcome" id="welcome"></div>
+<section class="grid" aria-label="NEXUS modules">
+  <article class="module" onclick="openModule('survival')"><div class="num">MODULE 01</div><div class="emoji">🛡️</div><h2>AI Survival School</h2><p>Learn five simple habits for using AI safely and responsibly.</p></article>
+  <article class="module" onclick="openModule('skills')"><div class="num">MODULE 02</div><div class="emoji">🧠</div><h2>Human Skill Guardian</h2><p>Reflect on the human abilities that make you uniquely you.</p></article>
+  <article class="module" onclick="openModule('career')"><div class="num">MODULE 03</div><div class="emoji">🚀</div><h2>Future Job Navigator</h2><p>Explore career paths based on the things you enjoy.</p></article>
+  <article class="module" onclick="openModule('opportunity')"><div class="num">MODULE 04</div><div class="emoji">🌉</div><h2>AI Opportunity Bridge</h2><p>Discover free resources to start learning future-ready skills.</p></article>
+  <article class="module" onclick="openModule('balance')"><div class="num">MODULE 05</div><div class="emoji">⚖️</div><h2>Human-AI Balance Monitor</h2><p>Check how well you balance AI support with independent thinking.</p></article>
+</section>
+
+<section class="workspace" id="workspace">
+  <div id="moduleContent"></div>
+  <div class="actions"><button class="secondary" onclick="closeModule()">← Back to modules</button></div>
+</section>
+<div class="foot">PROJECT NEXUS · Think independently. Learn continuously. Grow together.</div>
+</main>
+<script>
+let userName = "";
+function welcomeUser(){
+  const value=document.getElementById('visitorName').value.trim();
+  if(!value){document.getElementById('welcome').textContent="Please enter your name to begin.";return;}
+  userName=value;
+  document.getElementById('welcome').textContent="WELCOME, "+userName.toUpperCase()+" — choose a NEXUS module below.";
+}
+function openModule(which){
+  const panel=document.getElementById('workspace'), content=document.getElementById('moduleContent');
+  const modules={
+    survival:`<h2>🛡️ AI Survival School</h2><p class="intro">Learn how to use AI as a helpful assistant while keeping your judgement and safety at the centre.</p><div class="tips">
+      <div class="tip"><b>01 · Verify information.</b><br>Check important AI-generated facts using reliable sources.</div>
+      <div class="tip"><b>02 · Protect your privacy.</b><br>Never share passwords, private details or sensitive information with AI tools.</div>
+      <div class="tip"><b>03 · Understand, don't copy.</b><br>Use AI explanations to learn the process, not to avoid learning.</div>
+      <div class="tip"><b>04 · Develop your own ideas.</b><br>Think first and use AI to explore or improve your ideas.</div>
+      <div class="tip"><b>05 · Make your own decisions.</b><br>AI can offer suggestions, but people are responsible for their choices.</div>
+    </div>`,
+    skills:`<h2>🧠 Human Skill Guardian</h2><p class="intro">Rate how confident you currently feel in each skill. Be honest—this is a reflection tool, not an exam.</p>
+      <div class="formgrid">
+        ${skillField('creativity','Creativity')}${skillField('thinking','Critical Thinking')}${skillField('communication','Communication')}${skillField('problem','Problem Solving')}
+      </div><button onclick="calculateSkills()">Calculate my skill score</button><div class="result" id="skillResult"></div>`,
+    career:`<h2>🚀 Future Job Navigator</h2><p class="intro">Choose the area that interests you most to explore possible future careers.</p>
+      <div class="field"><label for="interest">My favourite interest</label><select id="interest"><option value="">Choose an interest</option><option value="technology">Technology</option><option value="science">Science</option><option value="creativity">Creativity</option><option value="people">Helping People</option><option value="environment">Environment</option></select></div>
+      <div class="actions"><button onclick="suggestCareer()">Explore careers</button></div><div class="result" id="careerResult"></div>`,
+    opportunity:`<h2>🌉 AI Opportunity Bridge</h2><p class="intro">Learning is the bridge to your future. Explore these free learning resources and practise at your own pace.</p>
+      <div class="links">
+        <a class="resource" href="https://www.w3schools.com/python/" target="_blank" rel="noopener"><span><b>Python</b><small>Learn programming fundamentals</small></span><b>↗</b></a>
+        <a class="resource" href="https://www.elementsofai.com/" target="_blank" rel="noopener"><span><b>Elements of AI</b><small>Explore the basics of artificial intelligence</small></span><b>↗</b></a>
+        <a class="resource" href="https://cs50.harvard.edu/" target="_blank" rel="noopener"><span><b>Harvard CS50</b><small>Build computer science foundations</small></span><b>↗</b></a>
+        <a class="resource" href="https://grow.google/" target="_blank" rel="noopener"><span><b>Grow with Google</b><small>Discover digital skills and learning pathways</small></span><b>↗</b></a>
+      </div>`,
+    balance:`<h2>⚖️ Human-AI Balance Monitor</h2><p class="intro">Think about your usual learning habits. Rate each statement from 1 (not often) to 10 (very often).</p>
+      <div class="formgrid">
+        ${rangeField('aiUse','How often do you use AI for learning?')}
+        ${rangeField('independent','How often do you solve problems independently?')}
+        ${rangeField('checking','How often do you check AI answers yourself?')}
+      </div><button onclick="calculateBalance()">Check my balance</button><div class="result" id="balanceResult"></div>`
+  };
+  content.innerHTML=modules[which];panel.classList.add('active');panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function skillField(id,label){return `<div class="field"><label for="${id}">${label} (1–10)</label><input id="${id}" type="number" min="1" max="10" value="7"></div>`}
+function rangeField(id,label){return `<div class="field"><label for="${id}">${label}</label><input id="${id}" type="number" min="1" max="10" value="5"></div>`}
+function getRating(id){const el=document.getElementById(id);const n=Number(el.value);if(!el.value||!Number.isInteger(n)||n<1||n>10){el.focus();throw new Error('Please enter a whole number from 1 to 10 for every rating.');}return n;}
+function showError(target,error){target.className='result show';target.textContent=error.message;}
+function calculateSkills(){
+ const out=document.getElementById('skillResult');try{
+ const avg=(getRating('creativity')+getRating('thinking')+getRating('communication')+getRating('problem'))/4;
+ const message=avg>=8?'Excellent! Your human skills are developing well. Keep challenging yourself.':avg>=5?'Good progress! Keep practising and applying these skills in real life.':'A great place to start: try creative activities, discussions and real-world challenges.';
+ out.className='result show';out.innerHTML=`<div class="score">${avg.toFixed(2)} / 10</div><b>Your Human Skill Score</b><p>${message}</p><p>Remember: skills grow through practice, curiosity and experience.</p>`;
+ }catch(e){showError(out,e);}
+}
+function suggestCareer(){
+ const value=document.getElementById('interest').value,out=document.getElementById('careerResult');
+ const careers={technology:['AI Engineer','Robotics Developer'],'science':['Scientific Researcher','Biotechnologist'],'creativity':['Digital Designer','Creative Technologist'],'people':['Teacher','Healthcare Professional'],'environment':['Environmental Scientist','Sustainability Expert']};
+ if(!value){out.className='result show';out.textContent='Please choose an interest first.';return;}
+ out.className='result show';out.innerHTML=`<b>Career paths to explore:</b><p class="score" style="font-size:1.35rem">${careers[value].join(' / ')}</p><p>Start exploring this field, practise related skills and stay curious. Your interests can change as you learn!</p>`;
+}
+function calculateBalance(){
+ const out=document.getElementById('balanceResult');try{
+ const ai=getRating('aiUse'),ind=getRating('independent'),check=getRating('checking'),score=(ind+check)/2;
+ let message=(ai>=8&&ind<=4)?'Try balancing AI assistance with independent learning. Before asking AI, attempt the problem yourself.':(ind>=7&&check>=7)?'Great! You are building independent thinking and checking information carefully.':'You are making progress. Keep using AI thoughtfully while strengthening your own skills.';
+ out.className='result show';out.innerHTML=`<div class="score">${score.toFixed(2)} / 10</div><b>Your Independent Learning Score</b><p>${message}</p><p>AI is most useful when it supports your thinking—not when it replaces it.</p>`;
+ }catch(e){showError(out,e);}
+}
+function closeModule(){document.getElementById('workspace').classList.remove('active');document.getElementById('workspace').scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('visitorName').addEventListener('keydown',e=>{if(e.key==='Enter')welcomeUser();});
+</script>
+</body>
+</html>
